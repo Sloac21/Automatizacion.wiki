@@ -1,6 +1,7 @@
 # Industrial Automation Project – Monitoring Chemical Liquid Tank Levels  
 
-## 🎯 Objetivo del Proyecto  
+## 🎯 Objetivo del Proyecto
+
 ## 📘 Descripción General  
 ## 📂 Contenido de la Wiki  
 - [Task 1: HMI en CODESYS](Task1_HMI.md)  
