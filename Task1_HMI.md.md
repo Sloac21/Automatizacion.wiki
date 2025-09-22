@@ -1,7 +1,33 @@
 # Task 1: Diseño e Implementación de HMI en CODESYS  
 
-## 🔍 Introducción al HMI  
-## 🖥️ Desarrollo en CODESYS  
+## 🔍 Introducción al HMI
+Un Human-Machine Interface (HMI) es la interfaz gráfica que permite la comunicación entre el operador y el sistema de control industrial. A través del HMI, el usuario puede visualizar el estado del proceso, recibir alertas y ejecutar acciones sobre los actuadores.
+
+En este ejercicio, el HMI tiene como funciones principales:
+
+* Monitorear el nivel de líquido dentro de un tanque químico.
+
+* Mostrar en tiempo real la información proveniente de los sensores de nivel.
+
+* Indicar el estado de las bombas.
+
+* Generar alarmas visuales en situaciones anormales (sobrellenado, vacío, lecturas incoherentes).
+
+El HMI es clave para garantizar la seguridad y la eficiencia operativa del proceso.
+
+## 🖥️ Desarrollo en CODESYS
+El desarrollo en CODESYS se basó en la creación de una pantalla gráfica interactiva que representa el tanque y sus diferentes estados de operación.
+
+Los elementos principales del HMI incluyen:
+
+* Alarmas visuales: Indicadores por medio de luces ERROR, TANK EMPTY, FILL LEVEL TOO HIGH< FILL LEVEL TOO LOW y FILL LEVEL CORRECT. Asosiadas a las salidas digitales del PLC (H5 H4, H3, H2, H1 respectivamente).
+
+* Botón de arranque (Start): permite habilitar el sistema.
+
+* Senores del sistema: 3 sensores que indican el nivel del liquido representado por 3 interrumptores B1  que indica que el tanque esta vacio, B2 que esta en la cantidad minima de nivel de liquido requerida y B3 representa que hay un desbordamiento del liquido.
+
+Este HMI está respaldado por la lógica implementada en Ladder, la cual asegura que cada cambio en las entradas (sensores) se refleje de manera inmediata en las salidas y en la interfaz.
+
 ### Diagrama Ladder  
 ### Diseño del HMI (pantallas gráficas)  
 ## 📑 Evidencias  
