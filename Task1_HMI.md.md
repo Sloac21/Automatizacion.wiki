@@ -20,7 +20,7 @@ El desarrollo en CODESYS se basó en la creación de una pantalla gráfica inter
 
 Los elementos principales del HMI incluyen:
 
-* Alarmas visuales: Indicadores por medio de luces ERROR, TANK EMPTY, FILL LEVEL TOO HIGH< FILL LEVEL TOO LOW y FILL LEVEL CORRECT. Asosiadas a las salidas digitales del PLC (H5 H4, H3, H2, H1 respectivamente).
+* Alarmas visuales: Indicadores por medio de luces ERROR, TANK EMPTY, FILL LEVEL TOO HIGH, FILL LEVEL TOO LOW y FILL LEVEL CORRECT. Asosiadas a las salidas digitales del PLC (H5 H4, H3, H2, H1 respectivamente).
 
 * Botón de arranque (Start): permite habilitar el sistema.
 
@@ -28,7 +28,46 @@ Los elementos principales del HMI incluyen:
 
 Este HMI está respaldado por la lógica implementada en Ladder, la cual asegura que cada cambio en las entradas (sensores) se refleje de manera inmediata en las salidas y en la interfaz.
 
-### Diagrama Ladder  
+### Diagrama Ladder
+El control se implementa en Ladder Diagram con las siguientes ideas clave:
+
+Latch/Unlatch de Power:
+
+Rung 1 (Set): .start S → activa .power.
+
+Rung 2 (Reset): .stop R → desactiva .power.
+
+Rung 3: genera .npower (auxiliar “no power”) a partir de .power para usarlo en la visualización o lógicas auxiliares.
+
+Alarma por lecturas incoherentes (H5):
+
+Invalida combinaciones “físicamente imposibles” de sensores, por ejemplo:
+
+B3=1 con B2=0 (alto sin medio)
+
+B2=1 con B1=0 (medio sin bajo)
+
+La alarma sólo participa cuando hay Power activo.
+
+Salidas H1–H4 (estados del tanque), siempre bloqueadas por NOT H5:
+
+H1: estado “rango seguro” o correcto (Bajo y Medio activos, Alto apagado).
+
+H2: transición hacia medio (solo Bajo activo).
+
+H3: nivel alto (Bajo y Alto activos).
+
+H4: tanque vacío (Bajo y Alto apagados).
+
+| B3 (Alto) | B2 (Medio) | B1 (Bajo) | Estado esperado | Salida |
+| :---: | :---: | :---: | :---: | :---: |
+| 0 | 0 | 0 | Vacío | H4 |
+| 0 | 0 | 1 | Subiendo a medio | H2 |
+| 0 | 1 | 1 | Rango seguro | H1 |
+| 1 | 1 | 1 | Alto | H3 |
+
+
+
 ### Diseño del HMI (pantallas gráficas)  
 ## 📑 Evidencias  
 - Capturas de pantalla del HMI  
