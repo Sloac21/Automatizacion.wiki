@@ -1,4 +1,4 @@
-# Task 3: Implementacion Hardware Real
+# 🛠️ Task 3: Implementacion Hardware Real
 
 Una vez validado el programa en OPENPLC, el siguiente paso fue llevarlo al hardware. Gracias a la configuración previa de entradas y salidas digitales en el PLC virtual, fue posible generar el programa final para ser ejecutado directamente en un Arduino Uno.
 
