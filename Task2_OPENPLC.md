@@ -5,7 +5,7 @@ OPENPLC es un entorno de control de código abierto que permite programar y ejec
 
 En este ejercicio, OPENPLC se utilizp como puente entre la lógica implementada en el diagrama Ladder y la ejecucion sobre un dispositivo fisico, permitiendo comprobar que las condiciones del sistema (niveles del tanque y alarmas) respondieran igual tanto en simulación como en ejecución real.
 
-##⚙️ Qué se hizo
+## ⚙️ Qué se hizo
 
 El primer paso replicar nuestra logica ladder en OPENPLC EDITOR adaptandolo para ser reconocida por OPENPLC. Para luego poder hacer la configuraron de las entradas y salidas digitales.
 
