@@ -1,10 +1,35 @@
-# Task 2: Validación en OPENPLC y Equipos Reales  
+# Task 2: Validación en OPENPLC
 
 ## ⚡ Introducción a OPENPLC  
-## 🔌 Conexión con Hardware Real  
-### Entradas (sensores de nivel)  
-### Salidas (bombas, LEDs)  
-## 🛠️ Procedimiento de Validación  
+OPENPLC es un entorno de control de código abierto que permite programar y ejecutar proyectos de automatización industrial siguiendo el estándar IEC 61131-3. Una de sus principales ventajas es que puede correr en diferentes dispositivos, desde un computador hasta un microcontrolador como Arduino. Gracias a esto, se convierte en una excelente herramienta para validar programas desarrollados en entornos de simulación (como CODESYS) y luego llevarlos a la práctica con hardware real.
+
+En este ejercicio, OPENPLC se utilizp como puente entre la lógica implementada en el diagrama Ladder y la ejecucion sobre un dispositivo fisico, permitiendo comprobar que las condiciones del sistema (niveles del tanque y alarmas) respondieran igual tanto en simulación como en ejecución real.
+
+##⚙️ Qué se hizo
+
+El primer paso replicar nuestra logica ladder en OPENPLC EDITOR adaptandolo para ser reconocida por OPENPLC. Para luego poder hacer la configuraron de las entradas y salidas digitales.
+
+Entradas digitales: sensores de nivel B1, B2, B3 y el botón Start.
+
+Salidas digitales: indicadores H1, H2, H3, H4 y la alarma H5.
+
+Una vez hecho el mapeo, se ejecutó el programa en el runtime de OPENPLC, lo que permitió verificar en el propio software que el diagrama Ladder respondía como se esperaba. Cada transición de sensores encendía la salida correspondiente y, en caso de lecturas imposibles, la alarma bloqueaba el resto de estados.
+
+El siguiente paso fue preparar el sistema para validarlo en un Arduino, cargando el firmware de OPENPLC y asociando cada entrada y salida a un pin físico. De este modo, los sensores (conmutadores o pulsadores en la práctica) quedaron conectados a las entradas digitales, mientras que las salidas se vincularon a LEDs que simulaban las alarmas e indicadores.
+
+| Señal | Dirección | Tipo  | Descripción                       |
+|------:|:---------:|:-----:|-----------------------------------|
+| B1    |  %IX0.0   | BOOL  | Sensor nivel bajo                 |
+| B2    |  %IX0.1   | BOOL  | Sensor nivel medio                |
+| B3    |  %IX0.2   | BOOL  | Sensor nivel alto                 |
+| Start |  %IX0.3   | BOOL  | Botón de arranque                 |
+| H1    |  %QX0.0   | BOOL  | Indicador / salida 1              |
+| H2    |  %QX0.1   | BOOL  | Indicador / salida 2              |
+| H3    |  %QX0.2   | BOOL  | Indicador / salida 3              |
+| H4    |  %QX0.3   | BOOL  | Indicador / salida 4              |
+| H5    |   —       | BOOL  | Alarma por lecturas inválidas     |
+| Power |   —       | BOOL  | Habilitación general              |
+
 ## 📑 Evidencias  
-- Esquemas de conexión  
-- Resultados de pruebas con fotos/capturas
+- Logica Ladder  
+- Resultados de pruebas
