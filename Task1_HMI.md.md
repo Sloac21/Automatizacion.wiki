@@ -68,7 +68,13 @@ H4: tanque vacío (Bajo y Alto apagados).
 
 
 
-### Diseño del HMI (pantallas gráficas)  
+### Diseño del HMI (pantallas gráficas)
+El HMI que se diseñó en CODESYS busca mostrar de manera simple cómo funciona el sistema de monitoreo del tanque. En la interfaz aparecen los sensores B1, B2 y B3, que representan los niveles bajo, medio y alto del tanque, junto con una imagen del propio tanque para dar un contexto visual al operador. La idea es que, de un vistazo, se pueda relacionar qué sensor está activo con el nivel real del líquido.
+
+A la derecha se construyó un centro de monitoreo con diferentes luces que indican lo que está pasando en el proceso. Por ejemplo, hay una luz que se enciende cuando ocurre un error en la lectura de los sensores, otra que marca cuando el tanque está vacío, una que avisa si el nivel está demasiado alto, otra si está muy bajo y una verde que confirma que el tanque se encuentra en el nivel correcto. Con esto, el operador no necesita interpretar directamente las señales de los sensores, sino que recibe la información ya procesada en un lenguaje visual claro.
+
+Finalmente, en la parte inferior se añadieron los controles básicos de Start y Stop, junto con luces de estado que muestran si el sistema está encendido o apagado. Esto permite probar el funcionamiento del programa de manera sencilla y hacer una simulación bastante cercana a cómo sería en un entorno real de automatización.
+
 ## 📑 Evidencias  
 - Capturas de pantalla del HMI  
 - Fragmentos de código en Ladder
