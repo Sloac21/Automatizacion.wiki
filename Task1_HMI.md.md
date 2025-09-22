@@ -53,7 +53,7 @@ Salidas H1–H4 (estados del tanque), siempre bloqueadas por NOT H5:
 
 H1: estado “rango seguro” o correcto (Bajo y Medio activos, Alto apagado).
 
-H2: transición hacia medio (solo Bajo activo).
+H2: transición hacia seguro (solo Bajo activo).
 
 H3: nivel alto (Bajo y Alto activos).
 
@@ -62,7 +62,7 @@ H4: tanque vacío (Bajo y Alto apagados).
 | B3 (Alto) | B2 (Medio) | B1 (Bajo) | Estado esperado | Salida |
 | :---: | :---: | :---: | :---: | :---: |
 | 0 | 0 | 0 | Vacío | H4 |
-| 0 | 0 | 1 | Subiendo a medio | H2 |
+| 0 | 0 | 1 | Subiendo a seguro | H2 |
 | 0 | 1 | 1 | Rango seguro | H1 |
 | 1 | 1 | 1 | Alto | H3 |
 
