@@ -17,6 +17,8 @@ Una vez hecho el mapeo, se ejecutó el programa en el runtime de OPENPLC, lo que
 
 El siguiente paso fue preparar el sistema para validarlo en un Arduino, cargando el firmware de OPENPLC y asociando cada entrada y salida a un pin físico. De este modo, los sensores (conmutadores o pulsadores en la práctica) quedaron conectados a las entradas digitales, mientras que las salidas se vincularon a LEDs que simulaban las alarmas e indicadores.
 
+Para preparar el Arduino como controlador, se utilizó el firmware de OPENPLC que convierte sus pines en entradas (%IX) y salidas (%QX), de acuerdo con la norma IEC. Con esta asignación, los sensores de nivel y botones se conectaron como entradas digitales, mientras que los LEDs de prueba representaron las salidas (indicadores de estado y alarma).
+
 | Señal | Dirección | Tipo  | Descripción                       |
 |------:|:---------:|:-----:|-----------------------------------|
 | B1    |  %IX0.0   | BOOL  | Sensor nivel bajo                 |
@@ -29,6 +31,8 @@ El siguiente paso fue preparar el sistema para validarlo en un Arduino, cargando
 | H4    |  %QX0.3   | BOOL  | Indicador / salida 4              |
 | H5    |   —       | BOOL  | Alarma por lecturas inválidas     |
 | Power |   —       | BOOL  | Habilitación general              |
+
+Este direccionamiento se configuró en el archivo de mapeo de OPENPLC, lo que permitió que cada sensor conectado al Arduino se leyera como una entrada digital (%IX), y que los LEDs asociados a las salidas se controlaran como salidas digitales (%QX).
 
 ## 📑 Evidencias  
 - Logica Ladder  
