@@ -47,8 +47,8 @@ CODESYS (diseño y simulación) → OPENPLC (ejecución) → Hardware real (prue
 
 
 ## 📂 Contenido de la Wiki  
-- [Task 1: HMI en CODESYS](Task1_HMI.md)  
-- [Task 2: Validación en OPENPLC](Task2_OPENPLC.md)  
-- [Task 3: Documentación Completa](Task3_Report.md)  
-- [Task 4: Video Demostrativo](Task4_Video.md)  
-- [Conclusiones](Conclusiones.md)
+- [Task 1: HMI en CODESYS](Task1_HMI)  
+- [Task 2: Validación en OPENPLC](Task2_OPENPLC)  
+- [Task 3: Montaje Hardware](Task3_Hardware)  
+- [Task 4: Video Demostrativo](Task4_Video)  
+- [Conclusiones](Conclusiones)
