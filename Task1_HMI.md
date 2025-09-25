@@ -77,5 +77,5 @@ Finalmente, en la parte inferior se añadieron los controles básicos de Start y
 
 ## 📑 Evidencias  
 - Capturas de pantalla del HMI
-![alt](Automatizacion/Imagen_HMI.jpeg)
+![alt](https://github.com/Sloac21/Automatizacion/blob/224a1d7b6ce5969fd9a64ba0b67de1bd97620f48/Imagen_HMI.jpeg)
 - Fragmentos de código en Ladder
