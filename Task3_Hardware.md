@@ -19,5 +19,3 @@ Esta etapa permitió comprobar que el sistema no solo funcionaba en simulación 
 ## 📑 Evidencias  
 - Montaje Arduino y Hardware
 ![alt](https://github.com/Sloac21/Automatizacion/blob/df34893234b72a6939a69971a008afc715321816/Hardware_1.jpeg)
-![alt](https://github.com/Sloac21/Automatizacion/blob/df34893234b72a6939a69971a008afc715321816/Hardware_2.jpeg)
-![alt](https://github.com/Sloac21/Automatizacion/blob/df34893234b72a6939a69971a008afc715321816/Hardware_3.jpeg)
