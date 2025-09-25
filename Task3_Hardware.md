@@ -17,5 +17,7 @@ Con esta implementación, el Arduino ejecutó el programa como si fuera un PLC r
 Esta etapa permitió comprobar que el sistema no solo funcionaba en simulación y en el entorno de OPENPLC, sino también en condiciones físicas reales, lo que asegura su aplicabilidad práctica en un escenario industrial a pequeña escala.
 
 ## 📑 Evidencias  
-- Montaje Arduino  
-- Montaje Hardware
+- Montaje Arduino y Hardware
+![alt](https://github.com/Sloac21/Automatizacion/blob/df34893234b72a6939a69971a008afc715321816/Hardware_1.jpeg)
+![alt](https://github.com/Sloac21/Automatizacion/blob/df34893234b72a6939a69971a008afc715321816/Hardware_2.jpeg)
+![alt](https://github.com/Sloac21/Automatizacion/blob/df34893234b72a6939a69971a008afc715321816/Hardware_3.jpeg)
