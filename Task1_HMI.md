@@ -77,4 +77,5 @@ Finalmente, en la parte inferior se añadieron los controles básicos de Start y
 
 ## 📑 Evidencias  
 - Capturas de pantalla del HMI
+![alt](Imagen_HMI)
 - Fragmentos de código en Ladder
