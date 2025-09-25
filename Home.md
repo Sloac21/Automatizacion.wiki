@@ -1,4 +1,4 @@
-# Industrial Automation Project – Monitoring Chemical Liquid Tank Levels  
+# Proyecto de Automatización Industrial – Monitoreo de Niveles en Tanques de Líquidos Químicos
 
 ## 🎯 Objetivo del Proyecto
 
