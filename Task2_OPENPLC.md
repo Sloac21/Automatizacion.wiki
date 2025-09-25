@@ -35,5 +35,5 @@ Para preparar el Arduino como controlador, se utilizó el firmware de OPENPLC qu
 Este direccionamiento se configuró en el archivo de mapeo de OPENPLC, lo que permitió que cada sensor conectado al Arduino se leyera como una entrada digital (%IX), y que los LEDs asociados a las salidas se controlaran como salidas digitales (%QX).
 
 ## 📑 Evidencias  
-- Logica Ladder  
-- Resultados de pruebas
+- Logica Ladder y Enrutamiento
+![alt](https://github.com/Sloac21/Automatizacion/blob/df34893234b72a6939a69971a008afc715321816/Open_PLC.jpeg)  
