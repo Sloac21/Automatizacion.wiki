@@ -76,5 +76,5 @@ A la derecha se construyó un centro de monitoreo con diferentes luces que indic
 Finalmente, en la parte inferior se añadieron los controles básicos de Start y Stop, junto con luces de estado que muestran si el sistema está encendido o apagado. Esto permite probar el funcionamiento del programa de manera sencilla y hacer una simulación bastante cercana a cómo sería en un entorno real de automatización.
 
 ## 📑 Evidencias  
-- Capturas de pantalla del HMI 
+- Capturas de pantalla del HMI
 - Fragmentos de código en Ladder
