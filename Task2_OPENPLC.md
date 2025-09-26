@@ -1,7 +1,7 @@
 # Task 2: Validación en OPENPLC
 
 ## ⚡ Introducción a OPENPLC  
-OPENPLC es un entorno de control de código abierto que permite programar y ejecutar proyectos de automatización industrial siguiendo el estándar IEC 61131-3 [^1].
+OPENPLC es un entorno de control de código abierto que permite programar y ejecutar proyectos de automatización industrial siguiendo el estándar IEC 61131-3 [1].
 
 Una de sus principales ventajas es que puede correr en diferentes dispositivos, desde un computador hasta un microcontrolador como Arduino. Gracias a esto, se convierte en una excelente herramienta para validar programas desarrollados en entornos de simulación (como CODESYS) y luego llevarlos a la práctica con hardware real.
 
@@ -40,4 +40,4 @@ Este direccionamiento se configuró en el archivo de mapeo de OPENPLC, lo que pe
 - Logica Ladder y Enrutamiento
 ![alt](https://github.com/Sloac21/Automatizacion/blob/df34893234b72a6939a69971a008afc715321816/Open_PLC.jpeg)
 
-[^1]: Autonomy Logic. *OpenPLC Project*. Recuperado de: [https://autonomylogic.com](https://autonomylogic.com).
+[1]: Autonomy Logic. *OpenPLC Project*. Recuperado de: [https://autonomylogic.com](https://autonomylogic.com).
