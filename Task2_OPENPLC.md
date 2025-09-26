@@ -1,9 +1,7 @@
 # Task 2: Validación en OPENPLC
 
 ## ⚡ Introducción a OPENPLC  
-OPENPLC es un entorno de control de código abierto que permite programar y ejecutar proyectos de automatización industrial siguiendo el estándar IEC 61131-3 [1].
-
-Una de sus principales ventajas es que puede correr en diferentes dispositivos, desde un computador hasta un microcontrolador como Arduino. Gracias a esto, se convierte en una excelente herramienta para validar programas desarrollados en entornos de simulación (como CODESYS) y luego llevarlos a la práctica con hardware real.
+OPENPLC es un entorno de control de código abierto que permite programar y ejecutar proyectos de automatización industrial siguiendo el estándar IEC 61131-3 [1]. Una de sus principales ventajas es que puede correr en diferentes dispositivos, desde un computador hasta un microcontrolador como Arduino. Gracias a esto, se convierte en una excelente herramienta para validar programas desarrollados en entornos de simulación (como CODESYS) y luego llevarlos a la práctica con hardware real.
 
 En este ejercicio, OPENPLC se utilizp como puente entre la lógica implementada en el diagrama Ladder y la ejecucion sobre un dispositivo fisico, permitiendo comprobar que las condiciones del sistema (niveles del tanque y alarmas) respondieran igual tanto en simulación como en ejecución real.
 
