@@ -50,7 +50,12 @@ B2=1 con B1=0 (medio sin bajo)
 La alarma sólo participa cuando hay Power activo.
 
 Estos casos de error los sacamos a partir de una tabla donde se nos muestra 3 estados A B C y una columna Y la cual muestra los casos de "ERROR". Para nosotros esa columna Y es equivalente a nuestros casos de error o H5.
+
 ![alt](https://github.com/Sloac21/Automatizacion/blob/259d038a973652bf165268cbd135d4c3bf167ef8/H5_Table.jpeg)
+
+De esta tabla nace el siguinte circuito que representa de otra perpectiva el copoprtamiento de las situaciones de error o H5.
+
+![alt](https://github.com/Sloac21/Automatizacion/blob/259d038a973652bf165268cbd135d4c3bf167ef8/H5_Logic.jpeg)
 
 Salidas H1–H4 (estados del tanque), siempre bloqueadas por NOT H5:
 
