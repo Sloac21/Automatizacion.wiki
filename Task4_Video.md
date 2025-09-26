@@ -12,4 +12,4 @@ Finalmente, se enseña la implementación en hardware real, donde un DIP switch 
 
 Este video resume de manera visual el trabajo desarrollado y evidencia la transición desde la simulación hasta la implementación práctica en un entorno de automatización industrial.  
 
-📌 *Enlace al Video:* [https://youtu.be/tpBzGBln9II]
+📌 *Enlace al Video:* https://youtu.be/tpBzGBln9II
